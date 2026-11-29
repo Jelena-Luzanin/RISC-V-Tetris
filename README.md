@@ -39,10 +39,5 @@ The system combines a custom-designed CPU with VGA graphics and input interfaces
 - `MouseController/` – PS/2 mouse controller
 - `TetrisProgram/` – Tetris game source code
 
-## My Contribution
 
-My main contribution to this collaborative project was the design and implementation of the custom 32-bit RISC-V processor, focusing on its core architecture and components, including the ALU, register file, instruction decoder, control unit, and program counter.
 
-## Project Type
-
-Collaborative university project.
